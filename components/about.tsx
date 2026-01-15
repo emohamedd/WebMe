@@ -122,9 +122,9 @@ export default function About() {
                 Passionate Full-Stack Developer & UI Designer
               </motion.h3>
               <p className="text-muted-foreground leading-relaxed">
-                I'm a software engineer specializing in building exceptional digital experiences. 
-                Currently, I'm focused on creating accessible, human-centered products while 
-                continuously learning and exploring new technologies.
+                I'm a software engineer currently based in France, specializing in building exceptional digital experiences. 
+                I create websites, platforms, and mobile apps while focusing on accessible, human-centered products. 
+                Continuously learning and exploring new technologies.
               </p>
               <div className="flex gap-4">
                 <Button 
@@ -152,7 +152,7 @@ export default function About() {
                   className="group hover:bg-secondary/10 relative overflow-hidden"
                   asChild
                 >
-                  <a href="/resume.pdf" target="_blank" rel="noopener noreferrer">
+                  <a href="/resumely.pdf" target="_blank" rel="noopener noreferrer">
                     <motion.span
                       className="absolute inset-0 bg-gradient-to-r from-primary/10 to-secondary/10 opacity-0 group-hover:opacity-100 transition-opacity duration-300"
                     />

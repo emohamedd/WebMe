@@ -6,7 +6,7 @@ export default function Footer() {
           <p className="text-sm text-muted-foreground">
             {new Date().getFullYear()}
           </p>
-          <p className="text-sm text-muted-foreground">Designed and built with ❤️ By Emohamedd</p>
+          <p className="text-sm text-muted-foreground"> Dev : By Emohamedd</p>
         </div>
       </div>
     </footer>

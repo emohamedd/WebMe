@@ -7,6 +7,15 @@ import { Briefcase, GraduationCap } from "lucide-react"
 
 const timelineItems = [
   {
+    title: "IT ARCHITECT",
+    organization: "42 lyon school",
+    organizationUrl: "https://42lyon.fr/",
+    period: "5 janv 2026 - Present",
+    description:
+      "Completing my studies at 42 lyon school after finishing my core curriculum at 1337 coding school. Focusing on IT architecture and advanced system design.",
+    type: "education",
+  },
+  {
     title: "Freelance UI Designer & Web Developer",
     organization: "Self-employed / Upwork",
     organizationUrl: "https://www.upwork.com",

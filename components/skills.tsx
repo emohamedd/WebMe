@@ -3,7 +3,7 @@
 import { motion } from "framer-motion"
 import { useInView } from "framer-motion"
 import { useRef } from "react"
-import { Code2, Database, Globe, Layers, PenTool, Terminal, Cpu, Braces, Server, Layout, Palette, GitBranch } from "lucide-react"
+import { Code2, Database, Globe, Layers, PenTool, Terminal, Cpu, Braces, Server, Layout, Palette, GitBranch, Smartphone } from "lucide-react"
 
 export default function Skills() {
   const ref = useRef(null)
@@ -82,6 +82,15 @@ export default function Skills() {
         { name: "Illustrator", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/illustrator/illustrator-plain.svg" },
       ],
     },
+    {
+      title: "Mobile",
+      icon: Smartphone,
+      color: "from-teal-500/20 to-emerald-500/20",
+      skills: [
+        { name: "React Native", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" },
+        {name : "Android Studio", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/androidstudio/androidstudio-original.svg" },
+      ],
+    }
   ]
 
   const containerVariants = {

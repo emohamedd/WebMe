@@ -11,6 +11,24 @@ import { CustomAlert } from "@/components/ui/custom-alert"
 
 const projects = [
   {
+    title: "AlternateCoin",
+    description:
+      "A Web3 website for a crypto coin on the Solana blockchain. Full-stack platform featuring crypto wallet connection and blockchain integration.",
+    image: "/projects/alternatecoin.png",
+    tags: ["Next.js", "Tailwind CSS", "Web3", "Solana", "Blockchain"],
+    codeLink: "https://www.alternatecoin.fun/",
+    featured: true,
+  },
+  {
+    title: "PIXEEZUS",
+    description:
+      "A full-stack NFT platform in the Web3 space. Features 3D visuals and interactive elements for showcasing and trading NFTs.",
+    image: "/projects/pixeezus.png",
+    tags: ["Next.js", "Three.js", "Tailwind CSS", "Web3", "NFT"],
+    codeLink: "https://www.pixeez.us/",
+    featured: true,
+  },
+  {
     title: "CASAPUS - UM6P",
     description:
       "A MERN-stack Platform for managing all UM6P Casablanca Services , including Access Management , Booking , Security, and more.",

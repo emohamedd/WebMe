@@ -7,7 +7,7 @@ import "./globals.css"
 const inter = Inter({ subsets: ["latin"] })
 
 export const metadata: Metadata = {
-  title: "Mohamed Amine El Gaouej",
+  title: "Emohamedd",
   description: "Full-Stack Developer & UI Designer",
   icons: {
     icon: [
