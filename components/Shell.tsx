@@ -7,7 +7,7 @@ export function Header({ lang, other }: { lang: Lang; other: string }) {
   return (
     <header className="beam">
       <a className="skip" href="#main">{t.skip}</a>
-      <Link href={h} className="name">Mohamed Amine El Gaouej</Link>
+      <Link href={h} className="name">Amine El Gaouej</Link>
       <Nav label={lang === "fr" ? "Principale" : "Main"} open={t.menu} close={t.close}>
         <Link href={`${h}#${section[lang]}`}>{t.nav.projects}</Link>
         <Link href={`${h}#${lang === "fr" ? "competences" : "skills"}`}>{t.nav.skills}</Link>
@@ -22,5 +22,5 @@ export function Header({ lang, other }: { lang: Lang; other: string }) {
   );
 }
 export function Footer({ lang }: { lang: Lang }) {
-  return <footer className="foot"><p>© 2026 Mohamed Amine El Gaouej</p></footer>;
+  return <footer className="foot"><p>© 2026 Amine El Gaouej</p></footer>;
 }

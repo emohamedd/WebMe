@@ -6,7 +6,7 @@ export const site = "https://emohamedd.vercel.app";
 export const email = "a.elgaouej03@gmail.com";
 export const github = "https://github.com/emohamedd";
 export const linkedin = "https://www.linkedin.com/in/mohamed-amine-el-gaouej-3a908623b";
-export const cv: T = { fr: "/cv-mohamed-amine-el-gaouej-fr.pdf", en: "/cv-mohamed-amine-el-gaouej-en.pdf" };
+export const cv: T = { fr: "/cv-amine-el-gaouej-fr.pdf", en: "/cv-amine-el-gaouej-en.pdf" };
 export const section: T = { fr: "projets", en: "projects" };
 
 export type Project = {
@@ -388,7 +388,7 @@ export const clients: { name: string; text: T; href?: string; img: string; w: nu
 export const ui = {
   fr: {
     menu: "Menu", close: "Fermer",
-    title: "Mohamed Amine El Gaouej, développeur full-stack à Lyon",
+    title: "Amine El Gaouej, développeur full-stack à Lyon",
     desc: "Développeur full-stack et C/C++ à Lyon, formé à 1337 et 42. React, TypeScript, Node.js, Python, Docker. Des applications solides, de la base de données au dernier pixel.",
     skip: "Aller au contenu",
     nav: { projects: "Projets", skills: "Compétences", path: "Parcours", contact: "Contact" },
@@ -401,7 +401,7 @@ export const ui = {
     seeProjects: "Voir les projets",
     getCv: "Télécharger le CV",
     write: "Écrire un e-mail",
-    portraitAlt: "Portrait de Mohamed Amine El Gaouej, brodé en fils de soie",
+    portraitAlt: "Portrait de Amine El Gaouej, brodé en fils de soie",
     portraitTouch: "Mon portrait, brodé en soie.", portraitNote: "Mon portrait, brodé en soie. Attrapez-le à la souris.",
     cardsTitle: "Six cartes, six étoffes",
     cardsNote: "Lyon programmait déjà ses métiers à tisser avec des cartes perforées en 1804. Sur celles-ci, les trous codent le nom du projet en ASCII.",
@@ -434,7 +434,7 @@ export const ui = {
   },
   en: {
     menu: "Menu", close: "Close",
-    title: "Mohamed Amine El Gaouej, full-stack developer in Lyon",
+    title: "Amine El Gaouej, full-stack developer in Lyon",
     desc: "Full-stack and C/C++ developer in Lyon, France, trained at 1337 and 42. React, TypeScript, Node.js, Python, Docker. Solid apps, from the database to the last pixel.",
     skip: "Skip to content",
     nav: { projects: "Projects", skills: "Skills", path: "Background", contact: "Contact" },
@@ -447,7 +447,7 @@ export const ui = {
     seeProjects: "See the projects",
     getCv: "Download my CV",
     write: "Send an email",
-    portraitAlt: "Portrait of Mohamed Amine El Gaouej, embroidered in silk threads",
+    portraitAlt: "Portrait of Amine El Gaouej, embroidered in silk threads",
     portraitTouch: "My portrait, embroidered in silk.", portraitNote: "My portrait, embroidered in silk. Grab it with your mouse.",
     cardsTitle: "Six cards, six fabrics",
     cardsNote: "Lyon was already programming its looms with punched cards in 1804. On these, the holes spell the project’s name in ASCII.",

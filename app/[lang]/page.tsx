@@ -25,7 +25,7 @@ export default async function Home({ params }: { params: Promise<{ lang: string 
   const lang = (await params).lang as Lang, t = ui[lang], s = section[lang];
   const ids = { base: lang === "fr" ? "fondations" : "foundations", skills: lang === "fr" ? "competences" : "skills", path: lang === "fr" ? "parcours" : "background" };
   const person = {
-    "@context": "https://schema.org", "@type": "Person", name: "Mohamed Amine El Gaouej", url: `${site}/${lang}`, jobTitle: t.job, email: `mailto:${email}`,
+    "@context": "https://schema.org", "@type": "Person", name: "Amine El Gaouej", url: `${site}/${lang}`, jobTitle: t.job, email: `mailto:${email}`,
     address: { "@type": "PostalAddress", addressLocality: "Lyon", addressCountry: "FR" }, sameAs: [github, linkedin], knowsLanguage: ["ar", "fr", "en"],
     alumniOf: [{ "@type": "EducationalOrganization", name: "1337" }, { "@type": "EducationalOrganization", name: "42 Lyon Auvergne-Rhône-Alpes" }],
   };
@@ -38,7 +38,7 @@ export default async function Home({ params }: { params: Promise<{ lang: string 
         <section className="sec hero" style={color("#bfc3c2", "#0c2622")} data-cloth={cloth("portrait-soie", 1, "#0b453d", "#f6d5de", 1)}>
           <div className="col">
             <Hello hello={t.hello} text={t.helloText} />
-            <h1>Mohamed<br />Amine<br />El Gaouej</h1>
+            <h1>Amine<br />El Gaouej</h1>
             <p className="job">{t.job}</p>
             <p className="pitch">{t.pitch}</p>
             <p className="acts">

@@ -1,4 +1,4 @@
-# Portfolio de Mohamed Amine El Gaouej
+# Portfolio de Amine El Gaouej
 
 Le site est en ligne sur [emohamedd.vercel.app](https://emohamedd.vercel.app), en français et en anglais.
 
