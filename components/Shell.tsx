@@ -22,5 +22,5 @@ export function Header({ lang, other }: { lang: Lang; other: string }) {
   );
 }
 export function Footer({ lang }: { lang: Lang }) {
-  return <footer className="foot"><p>© 2026 Mohamed Amine El Gaouej</p><p>{ui[lang].foot}</p></footer>;
+  return <footer className="foot"><p>© 2026 Mohamed Amine El Gaouej</p></footer>;
 }
