@@ -41,7 +41,6 @@ export default async function Home({ params }: { params: Promise<{ lang: string 
             <h1>Mohamed<br />Amine<br />El Gaouej</h1>
             <p className="job">{t.job}</p>
             <p className="pitch">{t.pitch}</p>
-            <p className="avail">{t.avail}</p>
             <p className="acts">
               <Link className="btn" href={`#${s}`}>{t.seeProjects}</Link>
               <a className="btn line" href={cv[lang]}>{t.getCv}</a>
@@ -159,7 +158,7 @@ export default async function Home({ params }: { params: Promise<{ lang: string 
         <section id="contact" className="sec contact" style={color("#bfc1bc", "#0c2622")} data-cloth={cloth("lyon", 1, "#1d6a58", "#e58bb2", 1)}>
           <div className="col">
             <h2>{t.contactTitle}</h2>
-            <p className="lede">{t.avail}</p>
+            <blockquote className="lede quote"><p>{t.quote}</p></blockquote>
             <p>{t.contactText}</p>
             <p className="acts">
               <a className="btn" href={`mailto:${email}?subject=${encodeURIComponent(t.mailSubject)}`}>{t.write}</a>
