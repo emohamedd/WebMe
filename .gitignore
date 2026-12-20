@@ -19,4 +19,4 @@ node_modules/
 # Build files
 *.node
 *.node.d.ts
-*.tgz
+*.tgz*.tsbuildinfo
