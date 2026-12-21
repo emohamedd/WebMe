@@ -35,7 +35,7 @@ export default async function Home({ params }: { params: Promise<{ lang: string 
       <Header lang={lang} other={lang === "fr" ? "/en" : "/fr"} />
       <Loom pause={t.pause} play={t.play} />
       <main id="main">
-        <section className="sec hero" style={color("#bfc3c2", "#0c2622")} data-cloth={cloth("portrait-soie", 1, "#0b453d", "#f6d5de", 1)}>
+        <section className="sec hero" style={color("#bfc3c2", "#0c2622")} data-cloth={cloth("portrait-aura", 1, "#0b453d", "#f6d5de", 1)}>
           <div className="col">
             <Hello hello={t.hello} text={t.helloText} />
             <h1>Amine<br />El Gaouej</h1>
@@ -47,7 +47,7 @@ export default async function Home({ params }: { params: Promise<{ lang: string 
             </p>
             <p className="note"><span className="mouse">{t.portraitNote}</span><span className="touch">{t.portraitTouch}</span></p>
           </div>
-          <Silk src="portrait-soie" alt={t.portraitAlt} eager />
+          <Silk src="portrait-aura" alt={t.portraitAlt} eager />
         </section>
 
         <section className="sec index" id={s} style={color("#0c2622", "#e9efe9")} data-cloth="|0|#0b453d|#f6d5de|0">
