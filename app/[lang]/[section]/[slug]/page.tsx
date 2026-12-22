@@ -3,7 +3,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { Card } from "@/components/Card";
 import { Footer, Header } from "@/components/Shell";
-import { langs, projects, section, ui, type Lang } from "@/lib/content";
+import { jsonLd, langs, personId, projects, section, site, ui, type Lang } from "@/lib/content";
 
 export const dynamicParams = false;
 export const generateStaticParams = () => langs.flatMap((lang) => projects.map((p) => ({ lang, section: section[lang], slug: p.slug })));
@@ -18,7 +18,7 @@ export async function generateMetadata({ params }: P): Promise<Metadata> {
   return {
     title: p.name, description: p.line[lang],
     alternates: { canonical: `/${lang}/${section[lang]}/${slug}`, languages: { fr: `/fr/projets/${slug}`, en: `/en/projects/${slug}`, "x-default": `/fr/projets/${slug}` } },
-    openGraph: { type: "article", title: p.name, description: p.line[lang], url: `/${lang}/${section[lang]}/${slug}`, images: [img] },
+    openGraph: { type: "article", siteName: "Amine El Gaouej", title: p.name, description: p.line[lang], url: `/${lang}/${section[lang]}/${slug}`, images: [img] },
     twitter: { card: "summary_large_image", title: p.name, description: p.line[lang], images: [p.shots[0].src] },
   };
 }
@@ -28,8 +28,17 @@ export default async function Study({ params }: P) {
   const i = projects.findIndex((x) => x.slug === slug), p = projects[i];
   if (!p || s !== section[lang]) notFound();
   const t = ui[lang], o: Lang = lang === "fr" ? "en" : "fr", n = projects[(i + 1) % projects.length];
+  const url = `${site}/${lang}/${s}/${slug}`;
+  const graph = {
+    "@context": "https://schema.org",
+    "@graph": [
+      { "@type": "CreativeWork", "@id": `${url}#work`, url, name: p.name, headline: p.line[lang], description: p.text[lang], inLanguage: lang, image: `${site}${p.shots[0].src}`, author: { "@type": "Person", "@id": personId, name: "Amine El Gaouej", url: `${site}/` } },
+      { "@type": "BreadcrumbList", itemListElement: [{ "@type": "ListItem", position: 1, name: "Amine El Gaouej", item: `${site}/${lang}` }, { "@type": "ListItem", position: 2, name: p.name, item: url }] },
+    ],
+  };
   return (
     <>
+      <script type="application/ld+json" dangerouslySetInnerHTML={jsonLd(graph)} />
       <Header lang={lang} other={`/${o}/${section[o]}/${slug}`} />
       <main id="main" className="study" style={{ "--g": p.ground, "--k": p.ink } as React.CSSProperties}>
         <div className="top">

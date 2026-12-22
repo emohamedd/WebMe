@@ -7,6 +7,12 @@ export const email = "a.elgaouej03@gmail.com";
 export const github = "https://github.com/emohamedd";
 export const linkedin = "https://www.linkedin.com/in/mohamed-amine-el-gaouej-3a908623b";
 export const cv: T = { fr: "/cv-amine-el-gaouej-fr.pdf", en: "/cv-amine-el-gaouej-en.pdf" };
+export const portrait = "/soie/amine-el-gaouej.webp";
+
+/** The same person, described once for search engines and referenced from every page. */
+export const personId = `${site}/#amine-el-gaouej`;
+export const jsonLd = (x: object) => ({ __html: JSON.stringify(x).replace(/</g, "\\u003c") });
+
 export const section: T = { fr: "projets", en: "projects" };
 
 export type Project = {
@@ -415,6 +421,9 @@ export const ui = {
     draftNote: "C’est le dessin quadrillé qu’on prépare avant de tisser. Ici, chaque carré plein relie une compétence à un projet où je l’ai utilisée.",
     draftSkill: "Compétence", used: "utilisé", unused: "non utilisé",
     pathTitle: "Parcours",
+    whoTitle: "Qui est Amine El Gaouej ?",
+    who: "Amine El Gaouej est développeur full-stack à Lyon. Après le tronc commun 42 à 1337, au Maroc, Amine poursuit sa spécialisation à 42 Lyon et réalise des sites et des applications en freelance depuis mars 2023. Parmi ses projets : Palier, un assistant de maintenance industrielle, et CASAPUS, l’application des services du campus de l’UM6P, développée pendant un stage.",
+    whoName: "El Gaouej s’écrit aussi Elgaouej, comme dans l’adresse de ce site.",
     langs: "Langues", langsText: "Arabe (langue maternelle), français et anglais",
     clientsTitle: "Pour des clients",
     visit: "Ouvrir le site",
@@ -461,6 +470,9 @@ export const ui = {
     draftNote: "It is the squared drawing made before weaving. Here, each filled square links a skill to a project where I used it.",
     draftSkill: "Skill", used: "used", unused: "not used",
     pathTitle: "Background",
+    whoTitle: "Who is Amine El Gaouej?",
+    who: "Amine El Gaouej is a full-stack developer in Lyon, France. After the 42 core curriculum at 1337 in Morocco, Amine is now specialising at 42 Lyon and has built websites and apps as a freelancer since March 2023. Projects include Palier, an industrial maintenance assistant, and CASAPUS, the campus services app at UM6P, built during an internship.",
+    whoName: "El Gaouej is also spelled Elgaouej, as in this site’s address.",
     langs: "Languages", langsText: "Arabic (native), French and English",
     clientsTitle: "For clients",
     visit: "Open the site",

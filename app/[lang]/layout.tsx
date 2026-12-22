@@ -19,7 +19,8 @@ export async function generateMetadata({ params }: { params: Promise<{ lang: str
   return {
     metadataBase: new URL(site), title: { default: t.title, template: "%s | Amine El Gaouej" }, description: t.desc,
     alternates: { canonical: `/${lang}`, languages: { fr: "/fr", en: "/en", "x-default": "/fr" } },
-    openGraph: { type: "profile", title: t.title, description: t.desc, url: `/${lang}`, locale: lang === "fr" ? "fr_FR" : "en_GB", images: [{ url: "/partage.jpg", width: 1200, height: 630, alt: t.title }] },
+    authors: [{ name: "Amine El Gaouej", url: site }], creator: "Amine El Gaouej",
+    openGraph: { type: "profile", siteName: "Amine El Gaouej", firstName: "Amine", lastName: "El Gaouej", title: t.title, description: t.desc, url: `/${lang}`, locale: lang === "fr" ? "fr_FR" : "en_GB", images: [{ url: "/partage.jpg", width: 1200, height: 630, alt: t.title }] },
     twitter: { card: "summary_large_image", title: t.title, description: t.desc, images: ["/partage.jpg"] },
   };
 }

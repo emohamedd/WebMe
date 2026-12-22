@@ -3,7 +3,7 @@ import { Card } from "@/components/Card";
 import { Copy, Hello, Weave } from "@/components/Bits";
 import { Footer, Header } from "@/components/Shell";
 import { Loom } from "@/components/Loom";
-import { base42, clients, cv, draftCols, draftRows, email, github, linkedin, path, projects, roles, section, site, ui, type Lang } from "@/lib/content";
+import { base42, clients, cv, draftCols, draftRows, email, github, jsonLd, linkedin, path, personId, portrait, projects, roles, section, site, type Lang, ui } from "@/lib/content";
 
 const threads: Record<string, [string, string, string]> = {
   palier: ["palier", "#3f6b4f", "#f2c85a"], "dar-yemma": ["dar", "#7b2b12", "#ffb48a"], casapus: ["casapus", "#0e3b47", "#f08a4a"],
@@ -24,21 +24,30 @@ function Silk({ src, alt = "", eager }: { src: string; alt?: string; eager?: boo
 export default async function Home({ params }: { params: Promise<{ lang: string }> }) {
   const lang = (await params).lang as Lang, t = ui[lang], s = section[lang];
   const ids = { base: lang === "fr" ? "fondations" : "foundations", skills: lang === "fr" ? "competences" : "skills", path: lang === "fr" ? "parcours" : "background" };
-  const person = {
-    "@context": "https://schema.org", "@type": "Person", name: "Amine El Gaouej", url: `${site}/${lang}`, jobTitle: t.job, email: `mailto:${email}`,
-    address: { "@type": "PostalAddress", addressLocality: "Lyon", addressCountry: "FR" }, sameAs: [github, linkedin], knowsLanguage: ["ar", "fr", "en"],
-    alumniOf: [{ "@type": "EducationalOrganization", name: "1337" }, { "@type": "EducationalOrganization", name: "42 Lyon Auvergne-Rhône-Alpes" }],
+  const graph = {
+    "@context": "https://schema.org",
+    "@graph": [
+      { "@type": "WebSite", "@id": `${site}/#site`, url: `${site}/`, name: "Amine El Gaouej", alternateName: ["El Gaouej", "elgaouej.xyz"], inLanguage: ["fr", "en"], publisher: { "@id": personId } },
+      { "@type": "ProfilePage", "@id": `${site}/${lang}#page`, url: `${site}/${lang}`, name: t.title, description: t.desc, inLanguage: lang, isPartOf: { "@id": `${site}/#site` }, mainEntity: { "@id": personId } },
+      {
+        "@type": "Person", "@id": personId, name: "Amine El Gaouej", givenName: "Amine", familyName: "El Gaouej", alternateName: ["Amine Elgaouej", "Elgaouej"],
+        url: `${site}/`, image: `${site}${portrait}`, description: t.who, jobTitle: lang === "fr" ? "Développeur full-stack" : "Full-stack developer", email: `mailto:${email}`,
+        address: { "@type": "PostalAddress", addressLocality: "Lyon", addressCountry: "FR" }, sameAs: [linkedin, github], knowsLanguage: ["ar", "fr", "en"],
+        knowsAbout: ["React", "Next.js", "TypeScript", "Node.js", "Python", "PostgreSQL", "Docker", "C++"],
+        alumniOf: [{ "@type": "EducationalOrganization", name: "1337" }, { "@type": "EducationalOrganization", name: "42 Lyon Auvergne-Rhône-Alpes" }],
+      },
+    ],
   };
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(person).replace(/</g, "\\u003c") }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={jsonLd(graph)} />
       <Header lang={lang} other={lang === "fr" ? "/en" : "/fr"} />
       <Loom pause={t.pause} play={t.play} />
       <main id="main">
-        <section className="sec hero" style={color("#bfc3c2", "#0c2622")} data-cloth={cloth("portrait-aura", 1, "#0b453d", "#f6d5de", 1)}>
+        <section className="sec hero" style={color("#bfc3c2", "#0c2622")} data-cloth={cloth("amine-el-gaouej", 1, "#0b453d", "#f6d5de", 1)}>
           <div className="col">
             <Hello hello={t.hello} text={t.helloText} />
-            <h1>Amine<br />El Gaouej</h1>
+            <h1>Amine{" "}<br />El Gaouej</h1>
             <p className="job">{t.job}</p>
             <p className="pitch">{t.pitch}</p>
             <p className="acts">
@@ -47,7 +56,7 @@ export default async function Home({ params }: { params: Promise<{ lang: string 
             </p>
             <p className="note"><span className="mouse">{t.portraitNote}</span><span className="touch">{t.portraitTouch}</span></p>
           </div>
-          <Silk src="portrait-aura" alt={t.portraitAlt} eager />
+          <Silk src="amine-el-gaouej" alt={t.portraitAlt} eager />
         </section>
 
         <section className="sec index" id={s} style={color("#0c2622", "#e9efe9")} data-cloth="|0|#0b453d|#f6d5de|0">
@@ -134,6 +143,7 @@ export default async function Home({ params }: { params: Promise<{ lang: string 
         <section id={ids.path} className="sec" style={color("#0c2622", "#e9efe9")} data-cloth="|0|#12352c|#a9dcc0|0">
           <div className="full">
             <h2>{t.pathTitle}</h2>
+            <div className="who"><h3>{t.whoTitle}</h3><p>{t.who}</p><p>{t.whoName}</p></div>
             <ol className="path">
               {path.map((x) => (
                 <li key={x.name.en}><p className="when">{x.when[lang]}</p><div><h3>{x.name[lang]}</h3><p className="place">{x.place[lang]}</p><p>{x.text[lang]}</p></div></li>
