@@ -1,6 +1,6 @@
 # Portfolio de Amine El Gaouej
 
-Le site est en ligne sur [emohamedd.vercel.app](https://emohamedd.vercel.app), en français et en anglais.
+Le site est en ligne sur [elgaouej.xyz](https://elgaouej.xyz), en français et en anglais.
 
 Lyon programmait ses métiers à tisser avec des cartes perforées bien avant les ordinateurs. Le site reprend cette idée : une étoffe de soie en 3D montre d'abord mon portrait, puis se retisse pour chaque projet pendant le défilement.
 
