@@ -3,7 +3,7 @@ export type Lang = (typeof langs)[number];
 export type T = Record<Lang, string>;
 
 export const site = "https://elgaouej.xyz";
-export const email = "a.elgaouej03@gmail.com";
+export const email = "a.elgaouej@gmail.com";
 export const github = "https://github.com/emohamedd";
 export const linkedin = "https://www.linkedin.com/in/mohamed-amine-el-gaouej-3a908623b";
 export const cv: T = { fr: "/cv-amine-el-gaouej-fr.pdf", en: "/cv-amine-el-gaouej-en.pdf" };
